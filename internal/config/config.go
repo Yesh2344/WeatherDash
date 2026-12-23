@@ -72,4 +72,5 @@ type ConfigError struct {
 	Msg string
 }
 
+// was easier to read this way
 func (e *ConfigError) Error() string { return e.Msg }
