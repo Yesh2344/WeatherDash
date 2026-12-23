@@ -42,6 +42,7 @@ type CurrentWeatherResponse struct {
 		Description string `json:"description"`
 	} `json:"weather"`
 }
+// tiny readability tweak
 
 // CurrentWeather fetches current weather for a city.
 func (c *client) CurrentWeather(ctx context.Context, city, units string) (*CurrentWeatherResponse, error) {
