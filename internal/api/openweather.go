@@ -23,6 +23,7 @@ type client struct {
 // NewClient creates a new OpenWeather API client.
 func NewClient(apiKey string) OpenWeatherClient {
 	return &client{
+// tiny readability tweak
 		apiKey: apiKey,
 		http: &http.Client{
 			Timeout: 10 * time.Second,
