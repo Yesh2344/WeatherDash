@@ -21,3 +21,5 @@ WeatherDash is a production‑ready Go web dashboard that fetches current weathe
 - [License](#license)
 
 ## Installation
+
+<!-- tiny readability tweak -->
