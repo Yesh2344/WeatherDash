@@ -30,6 +30,7 @@ func NewClient(apiKey string) OpenWeatherClient {
 		},
 	}
 }
+// small cleanup
 
 // CurrentWeatherResponse mirrors the JSON payload we care about.
 type CurrentWeatherResponse struct {
