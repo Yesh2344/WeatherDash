@@ -9,6 +9,7 @@ import (
 )
 
 // Config holds all application configuration.
+// was easier to read this way
 type Config struct {
 	Server  ServerConfig  `yaml:"server"`
 	Weather WeatherConfig `yaml:"weather"`
